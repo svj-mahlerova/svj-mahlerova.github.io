@@ -100,7 +100,7 @@
         .map(n => `<div class="note"><time>${date(n.datum)}</time><div>${esc(n.text)}</div></div>`).join("")
     : `<p class="empty">Zatím žádné poznámky.</p>`;
 
-  document.getElementById("pro").textContent = `15 bytů a společné prostory · podklad pro ${D.pro}`;
+  document.getElementById("pro").textContent = `15 bytů (14 elektroměrů) a společné prostory · podklad pro ${D.pro}`;
   document.getElementById("app").innerHTML = `
     <section>
       <h2>Souhrn</h2>
