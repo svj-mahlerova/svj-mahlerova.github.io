@@ -8,7 +8,8 @@ window.SPOTREBA = {
   //   jistic  – např. "3×20 A", "1×25 A"
   // Byty 6 a 7 mají společný elektroměr, proto jsou v jednom řádku (14 odběrných míst).
   byty: [
-    { byt: "1", poznamka: "chybí podklady" },
+    { byt: "1", kwhRok: 1300, obdobi: "plán od 8. 12. 2025", sazba: "D57d", jistic: "3×25 A",
+      poznamka: "Odhad, ne naměřená spotřeba: plánovaná spotřeba ze smlouvy s innogy (VT 800 + NT 500 kWh/rok). Nový odběratel od 8. 12. 2025, takže vyúčtování zatím není. Zálohy 2 000 Kč/měsíc (24 000 Kč/rok) naznačují spíš vyšší spotřebu. Dvoutarifní sazba D57d (přímotop/tepelné čerpadlo)." },
     { byt: "2", kwhRok: 2107, obdobi: "23. 10. 2025 – 26. 10. 2026", sazba: "D02d", jistic: "3×25 A",
       poznamka: "Předchozí roky: 1 750 kWh (23/24), 3 317 kWh (24/25)" },
     { byt: "3", poznamka: "chybí podklady" },
@@ -32,6 +33,6 @@ window.SPOTREBA = {
     poznamka: "Odběr na SVJ (E.ON). Zálohy 1 460 Kč/čtvrtletí + doplatky (2023: 420 Kč, 2025: 760 Kč) → cca 6 000–6 600 Kč/rok. Spotřeba v kWh je jen na faktuře E.ON pro SVJ." },
   // poznamky: [{ datum: "2026-11-30", text: "..." }]
   poznamky: [
-    { datum: "2026-11-30", text: "Údaje z vyúčtování elektřiny 10/2025–10/2026 a z výpisů z účtu SVJ. Vyplněno 7 ze 14 odběrných míst (byty 6 a 7 mají společný elektroměr). Všechny známé byty mají jednotarifní sazbu (jen VT)." }
+    { datum: "2026-11-30", text: "Údaje z vyúčtování elektřiny 10/2025–10/2026 a z výpisů z účtu SVJ. Vyplněno 8 ze 14 odběrných míst (byty 6 a 7 mají společný elektroměr); u bytu 1 jde jen o plánovanou spotřebu ze smlouvy. Byt 1 má dvoutarifní sazbu D57d, ostatní známé byty jednotarifní (jen VT)." }
   ]
 };
