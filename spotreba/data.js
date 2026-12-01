@@ -1,5 +1,5 @@
 window.SPOTREBA = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
   pro: "IP Polná – návrh fotovoltaiky",
   // byty: [{ byt, kwhRok, obdobi, sazba, jistic, poznamka }]
   //   kwhRok  – roční spotřeba v kWh (číslo), prázdné = zatím nevyplněno
@@ -27,13 +27,14 @@ window.SPOTREBA = {
     { byt: "12", kwhRok: 1168, obdobi: "23. 10. 2025 – 26. 10. 2026", sazba: "D02d", jistic: "1×25 A",
       poznamka: "Předchozí roky: 480 kWh (23/24), 598 kWh (24/25). Topí plynem; kvůli nutné výměně kotle zvažuje při realizaci FVE elektrokotel (při 1×25 A by bylo nutné navýšit jistič)." },
     { byt: "13", kwhRok: 1491, obdobi: "23. 10. 2025 – 26. 10. 2026", sazba: "D02d", jistic: "1×25 A" },
-    { byt: "14", poznamka: "chybí podklady" },
+    { byt: "14", kwhRok: 1072, obdobi: "23. 10. 2025 – 26. 10. 2026", sazba: "D02d", jistic: "1×25 A",
+      poznamka: "Předchozí roky: 1 120 kWh (23/24), 1 040 kWh (24/25)" },
     { byt: "15", kwhRok: 970, sazba: "D02", poznamka: "Údaj sdělen ústně, bez faktury" }
   ],
   spolecne: { byt: "Společné prostory",
     poznamka: "Odběr na SVJ (E.ON). Zálohy 1 460 Kč/čtvrtletí + doplatky (2023: 420 Kč, 2025: 760 Kč) → cca 6 000–6 600 Kč/rok. Spotřeba v kWh je jen na faktuře E.ON pro SVJ." },
   // poznamky: [{ datum: "2026-11-30", text: "..." }]
   poznamky: [
-    { datum: "2026-11-30", text: "Údaje z vyúčtování elektřiny 10/2025–10/2026 a z výpisů z účtu SVJ. Vyplněno 9 ze 14 odběrných míst (byty 6 a 7 mají společný elektroměr); u bytu 1 jde jen o plánovanou spotřebu ze smlouvy. Byt 1 má dvoutarifní sazbu D57d, ostatní známé byty jednotarifní (jen VT)." }
+    { datum: "2026-11-30", text: "Údaje z vyúčtování elektřiny 10/2025–10/2026 a z výpisů z účtu SVJ. Vyplněno 10 ze 14 odběrných míst (byty 6 a 7 mají společný elektroměr); u bytu 1 jde jen o plánovanou spotřebu ze smlouvy. Byt 1 má dvoutarifní sazbu D57d, ostatní známé byty jednotarifní (jen VT)." }
   ]
 };
