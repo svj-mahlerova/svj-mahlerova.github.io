@@ -1,5 +1,5 @@
 window.SITE_DATA = {
-  updated: "2026-11-26",
+  updated: "2026-12-14",
   projects: [
     {
       id: "strecha",
@@ -37,7 +37,12 @@ window.SITE_DATA = {
           kontakt: "Jan Frydrychovský, +420 773 501 983",
           historie: [
             { datum: "2026-11-11", text: "Ozvou se. Pošlou někoho, kdo vyřeší akutní problémy před zimou a zároveň zaměří střechu, aby mohli udělat nabídku." },
-            { datum: "2026-11-25", text: "30. 11. v 9:00 bude volat člověk z Centrostavu – domluvíme schůzku." }
+            { datum: "2026-11-25", text: "30. 11. v 9:00 bude volat člověk z Centrostavu – domluvíme schůzku." },
+            { datum: "2026-12-11", text: "Schůzka na místě s p. Frydrychovským, byl u toho tesař / dodavatelská firma, která zajišťuje tesaře a zedníky:\n" +
+              "• Komíny jsou docela dobře omítnuté, zásadní práce na nich není potřeba. Ocení se přibližně; konkrétní zásah na jednotlivých komínech se domluví až na střeše a podle toho se doplatí.\n" +
+              "• Pozednici u bytu p. Strejčkové je určitě potřeba vyměnit.\n" +
+              "• Dál bude potřeba vyměnit některé trámy.\n" +
+              "• Bednění: odhadují výměnu asi 20 % prken, hlavně u hřebene střechy." }
           ]
         },
         {
